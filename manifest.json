@@ -2,9 +2,37 @@
   "title": "Tigress thread gallery",
   "description": "Все генерации из треда: character sheets, 3-view, cowgirl/doggystyle/pool anal, bunny side.",
   "created": "2026-08-09",
-  "updated": "2026-12-14T04:32+04:00",
+  "updated": "2026-12-14T14:02+04:00",
   "local_path": "C:\\Users\\hebp\\galleries\\tigress-thread-gallery",
   "items": [
+    {
+      "id": "velen-nude-sheet-detail-2x",
+      "file": "images/velen-nude-sheet-detail-2x.jpg",
+      "source": "_src-velen-nude-sheet-detail-2x.png",
+      "title": "Velen nude sheet detail 2x",
+      "category": "sheet",
+      "model": "Ideogram 4.6",
+      "note": "2816x2112, denoise 0.72, ECC align, laplacian stitch",
+      "date": "2026-12-14 14:02",
+      "pixels": "1800x1350",
+      "characters": [
+        "Tigra"
+      ]
+    },
+    {
+      "id": "velen-nude-detail-seed50",
+      "file": "images/velen-nude-detail-seed50.jpg",
+      "source": "_src-velen-nude-detail-seed50.png",
+      "title": "Velen nude painted detail seed 50",
+      "category": "scene",
+      "model": "Ideogram 4.6",
+      "note": "1536 square, denoise 0.72, realism 0.85, illustrated, mu 0.95, seed 50",
+      "date": "2026-12-14 14:02",
+      "pixels": "1536x1536",
+      "characters": [
+        "Tigra"
+      ]
+    },
     {
       "id": "velen-nude-painted-detail",
       "file": "images/velen-nude-painted-detail.jpg",

@@ -1,0 +1,13 @@
+A character portrait sheet: exactly 12 separate portraits in a strict grid of 4 columns and 3 rows, every cell the same size, thin dark teal gaps between the cells. Each cell is a head-and-shoulders portrait, the character fills the cell, looks slightly to the right, with a simple softly glowing background in its own colour. Portraits, left to right, top to bottom:
+1. A crab sailor with coral-red armour, one gigantic claw raised, a hat made from a big sea shell, a striped shirt. Background sea navy.
+2. A tiny bat monk with enormous ears, saffron robe, eyes closed in calm, a round golden gong strapped on the back. Background purple.
+3. A living campfire sitting in a round iron cauldron, flame face with a mischievous smile, holding a stick with a toasted marshmallow. Background ember orange.
+4. A chubby bumblebee pilot in a leather aviator cap with goggles, fluffy collar, a long brass lance on the shoulder. Background honey yellow.
+5. A girl with an old round-cornered television instead of a head, a simple smiling face drawn in glowing lines on the screen, bent antennas like ears, colourful cables around the neck like a scarf. Background magenta.
+6. A crow accountant with a gold coin monocle, a green vest and white collar, holding an abacus shaped like a blade. Background dark emerald.
+7. A dancer whose body is a painted wooden spinning top with red, white and gold stripes, two open paper fans, hair in a high bun. Background crimson.
+8. A gardener who is a living trimmed hedge in a straw hat, two flowers for eyes, huge garden shears on the shoulder. Background fresh leaf green.
+9. A walking machine with a big round glass fishbowl on top, a serious goldfish pilot inside the water, two red boxing gloves on mechanical arms. Background sky blue.
+10. A beaver construction foreman in a yellow hard hat and an orange vest, big front teeth, a wooden plank on the shoulder, a pencil behind the ear. Background brick orange.
+11. A proud goose cavalryman with a long neck, a tall dark blue hat with a plume, a jacket with gold cords, a curved sabre. Background royal blue.
+12. An owl librarian in a plum cardigan, half-moon glasses, a cloud of flying open books around her. Background plum.

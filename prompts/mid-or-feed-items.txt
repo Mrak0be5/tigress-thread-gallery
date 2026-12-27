@@ -1,0 +1,26 @@
+An icon sheet for a mobile game: exactly 24 separate item icons in a strict grid of 6 columns and 4 rows, every cell the same size, one object centred in each cell, the object fills about 80 percent of its cell, nothing crosses the cell borders, no grid lines, no frames, fully transparent background. Left to right, top to bottom:
+1. a pair of oversized patched boots.
+2. a golden soup spoon.
+3. a steel thermos with steam.
+4. a round shield made of wooden planks.
+5. an old crowbar.
+6. a rolled fishing net with cork floats.
+7. a small courtyard banner on a pole, coral and cream.
+8. a wooden cuckoo clock.
+9. a patched dark cloak with a glowing clasp.
+10. a copper coil with violet sparks.
+11. a pocket flashlight with a warm beam.
+12. a round smoke bomb with a short fuse and grey smoke.
+13. a round stone rune with a glowing red orange arrow.
+14. a round stone rune with a glowing green four leaf clover.
+15. a round stone rune with a glowing golden coin.
+16. a round stone rune with a glowing light blue winged shoe.
+17. a round stone rune with a glowing violet eye.
+18. a round stone rune with a glowing mint calm wave.
+19. a round stone rune with a glowing green sprout.
+20. a round cracked stone rune with glowing pink cracks.
+21. a teal card pack wrapped with a ribbon.
+22. a golden card pack with a star clasp.
+23. a wooden chest with bronze corners.
+24. a pink round chest shaped like a laughing mouth.
+Style: hand-painted storybook game art for a cosy, funny mobile strategy game. Chunky readable shapes, big simple forms, warm lantern light from the upper left, cool teal shadows, a soft rim light, slightly visible brush texture, clean strong silhouette. Everything is an original design: do not resemble characters, items or logos from any existing game, film or brand. No text, no letters, no numbers, no watermark.

@@ -1,0 +1,13 @@
+A character portrait sheet: exactly 12 separate portraits in a strict grid of 4 columns and 3 rows, every cell the same size, thin dark teal gaps between the cells. Each cell is a head-and-shoulders portrait, the character fills the cell, looks slightly to the right, with a simple softly glowing background in its own colour. Portraits, left to right, top to bottom:
+1. A walking brass samovar as a sturdy knight: round polished copper body, a small teapot as a crown, steam from the handles, tiny friendly glowing eyes behind the grille, burgundy scarf. Background burgundy.
+2. A stout cheerful weather auntie in a teal raincoat with white dots, a small thundercloud sitting on her head like a hat, holding a patched umbrella with sparks on its tips. Background storm blue.
+3. A snail gentleman knight with a monocle and a curled moustache, a huge spiral shell built like a little castle with towers and flags, mint skin. Background pale mint.
+4. A lanky young courier in a red cap with paper wings on it, a big leather satchel full of parcels, freckles, a wide grin. Background navy.
+5. A huge gentle motherly moss giantess, blue-green moss for hair, red mushrooms on her shoulders, bark skin, holding a small warm lantern. Background deep green.
+6. A broad giant whose head is a big bronze bell with two round holes for eyes, thick rope collar, teal cloak. Background bronze brown.
+7. A lynx girl with tufted ears, sandy fur, a long orange scarf, a giant wooden slingshot over the shoulder, cocky smile. Background sand orange.
+8. A jolly round doctor with thick goggles and a berry-stained white coat, a rack of glowing fruit jars on his back. Background raspberry.
+9. An elegant automaton chess queen carved of ivory and black lacquer, a crown with tiny floating pawns circling around it, calm violet eyes. Background violet.
+10. A lime-green grasshopper blacksmith in a leather apron, a tiny hammer behind the antenna, soot on the cheeks, an anvil strapped to the back. Background steel grey.
+11. A golem made of golden bread loaves with a poppy-seed crust, a rolling pin on the shoulder, flour dust in the air, kind sleepy eyes. Background warm cream brown.
+12. A slim seamstress of moonlight in a midnight blue dress, a crescent-shaped pincushion hat with pins, a giant silver needle with a glowing thread. Background midnight blue.

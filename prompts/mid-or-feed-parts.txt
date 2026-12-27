@@ -1,0 +1,14 @@
+An icon sheet for a mobile game: exactly 12 separate item icons in a strict grid of 4 columns and 3 rows, every cell the same size, one object centred in each cell, the object fills about 80 percent of its cell, nothing crosses the cell borders, no grid lines, no frames, fully transparent background. Left to right, top to bottom:
+1. a wooden slingshot with a red rubber band.
+2. an amber hand lantern.
+3. a heavy iron hammer.
+4. a round blue shield.
+5. a green thermos.
+6. a violet glowing battery.
+7. a teal gadget made of a slingshot and a battery that throws lightning.
+8. a hammer whose head is a glowing orange lantern.
+9. a green round shield with a teapot in the middle.
+10. a grey storm cloud with heavy rain.
+11. a steaming teapot with a small heart shaped steam.
+12. a winged golden arrow with speed lines.
+Style: hand-painted storybook game art for a cosy, funny mobile strategy game. Chunky readable shapes, big simple forms, warm lantern light from the upper left, cool teal shadows, a soft rim light, slightly visible brush texture, clean strong silhouette. Everything is an original design: do not resemble characters, items or logos from any existing game, film or brand. No text, no letters, no numbers, no watermark.

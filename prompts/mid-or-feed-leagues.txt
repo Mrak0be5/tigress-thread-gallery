@@ -1,0 +1,20 @@
+An icon sheet for a mobile game: exactly 18 separate league crest badges, each one richer and more precious than the previous one in a strict grid of 6 columns and 3 rows, every cell the same size, one object centred in each cell, the object fills about 80 percent of its cell, nothing crosses the cell borders, no grid lines, no frames, fully transparent background. Same shield-like outline family for all badges. Left to right, top to bottom:
+1. a tin badge with a park bench.
+2. a brown badge with an old computer mouse.
+3. a green wooden badge with a school bell.
+4. a teal badge with three houses.
+5. a blue badge with a city clock tower.
+6. an indigo badge with a graduation cap.
+7. a violet badge with a bus on a road.
+8. a purple silver badge with a compass.
+9. a magenta badge with a round map and mountains.
+10. a red badge with an open gate.
+11. an orange badge with a closed gate and a sealed letter.
+12. an amber badge with a globe.
+13. a golden badge with a stage light.
+14. an icy blue crystal badge with a snowflake crown.
+15. a sun shaped golden badge with a big trophy.
+16. a red and gold badge with a lion shaped lantern.
+17. a ruby and pearl badge with a world ring.
+18. a radiant white gold badge with a lighthouse and five flames.
+Style: hand-painted storybook game art for a cosy, funny mobile strategy game. Chunky readable shapes, big simple forms, warm lantern light from the upper left, cool teal shadows, a soft rim light, slightly visible brush texture, clean strong silhouette. Everything is an original design: do not resemble characters, items or logos from any existing game, film or brand. No text, no letters, no numbers, no watermark.

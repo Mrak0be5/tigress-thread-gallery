@@ -1,0 +1,14 @@
+An icon sheet for a mobile game: exactly 12 separate shop product illustrations in a strict grid of 4 columns and 3 rows, every cell the same size, one object centred in each cell, the object fills about 80 percent of its cell, nothing crosses the cell borders, no grid lines, no frames, fully transparent background. Left to right, top to bottom:
+1. a small handful of cyan crystals.
+2. a cloth bag with cyan crystals.
+3. a wooden casket full of cyan crystals.
+4. an iron chest overflowing with cyan crystals.
+5. a huge pile of cyan crystals on a cart.
+6. a round gift box with a bow and a warm glow.
+7. a starter backpack with a map, a key and crystals.
+8. a wooden shelf with golden trophy cups.
+9. an orange cat sitting on a crystal pile with a medal.
+10. a lantern spirit holding a treasure chest.
+11. a purse with amber coins.
+12. a big suitcase full of amber coins.
+Style: hand-painted storybook game art for a cosy, funny mobile strategy game. Chunky readable shapes, big simple forms, warm lantern light from the upper left, cool teal shadows, a soft rim light, slightly visible brush texture, clean strong silhouette. Everything is an original design: do not resemble characters, items or logos from any existing game, film or brand. No text, no letters, no numbers, no watermark.

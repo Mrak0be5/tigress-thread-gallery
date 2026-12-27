@@ -1,0 +1,26 @@
+An icon sheet for a mobile game: exactly 24 separate item icons in a strict grid of 6 columns and 4 rows, every cell the same size, one object centred in each cell, the object fills about 80 percent of its cell, nothing crosses the cell borders, no grid lines, no frames, fully transparent background. Left to right, top to bottom:
+1. a small stack of round amber coins stamped with a simple lantern.
+2. a big cyan faceted crystal shaped like a candle flame.
+3. a small golden trophy cup with two handles.
+4. a coral training pass card on a lanyard.
+5. a green notebook with a pencil.
+6. a simple grey iron key.
+7. a golden key with a star shaped bow.
+8. a chunky bronze key with a square bow.
+9. an open cloth pouch full of glowing golden dust.
+10. a pink laughing theatre mask.
+11. a violet glowing star shard.
+12. an orange round token with a laurel wreath.
+13. a rolled paper with a red wax seal.
+14. a round green glass flask with a cork.
+15. a round red badge with two crossed short swords.
+16. a red boxing glove.
+17. a small hatchet chopping a gold coin in half.
+18. a fan of three blank playing cards with coloured gems.
+19. a folded map with a red flag pin.
+20. two armoured fists bumping with sparks.
+21. a sheet of round lantern stickers.
+22. a handshake in front of a big coin.
+23. a round webcam with a red light and two chat bubbles.
+24. a teal hoodie on a wooden hanger.
+Style: hand-painted storybook game art for a cosy, funny mobile strategy game. Chunky readable shapes, big simple forms, warm lantern light from the upper left, cool teal shadows, a soft rim light, slightly visible brush texture, clean strong silhouette. Everything is an original design: do not resemble characters, items or logos from any existing game, film or brand. No text, no letters, no numbers, no watermark.

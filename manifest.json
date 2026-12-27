@@ -2,9 +2,425 @@
   "title": "Tigress thread gallery",
   "description": "Все генерации из треда: character sheets, 3-view, cowgirl/doggystyle/pool anal, bunny side.",
   "created": "2026-08-09",
-  "updated": "2026-12-27T02:12+04:00",
+  "updated": "2026-12-27T06:52+04:00",
   "local_path": "C:\\Users\\hebp\\galleries\\tigress-thread-gallery",
   "items": [
+    {
+      "id": "mid-or-feed-cards",
+      "file": "images/mid-or-feed-cards.jpg",
+      "source": "cards.png",
+      "title": "Мид или фид: карты Войны троп",
+      "category": "sheet",
+      "model": "GPT Image 2.6 Sunburst",
+      "note": "",
+      "date": "2026-12-27 06:52",
+      "pixels": "1800x1800",
+      "prompt": "An icon sheet for a mobile game: exactly 16 separate item icons in a strict grid of 4 columns and 4 rows, every cell the same size, one object centred in each cell, the object fills about 80 percent of its cell, nothing crosses the cell borders, no grid lines, no frames, fully transparent background. Left to right, top to bottom:\n1. a pair of small brown running boots with tiny feather wings.\n2. a thick hand-knitted red and cream scarf, folded in a loop.\n3. a wooden bow with a tight glowing string.\n4. a hooded cloak made of green autumn leaves.\n5. an iron frying pan used as a shield, with a leather strap.\n6. a heavy oak club with iron bands.\n7. a brass oil lamp full of bright golden oil.\n8. a round polished glass lens in a brass ring with a star shaped sparkle.\n9. a short piece of a strong stone brick wall with moss.\n10. a wooden hourglass with glowing blue sand.\n11. two small bright sparks flying together, connected by a thin golden thread.\n12. a tall amber banner on a pole with a simple rising sun shape.\n13. a curved barrier made of warm golden light panels.\n14. three small walking lanterns with legs running together.\n15. a very bright round light bulb bursting with rays.\n16. a rolled parchment scroll with an amber wax seal.\nStyle: hand-painted storybook game art for a cosy, funny mobile strategy game. Chunky readable shapes, big simple forms, warm lantern light from the upper left, cool teal shadows, a soft rim light, slightly visible brush texture, clean strong silhouette. Everything is an original design: do not resemble characters, items or logos from any existing game, film or brand. No text, no letters, no numbers, no watermark.",
+      "prompt_file": "prompts/mid-or-feed-cards.txt",
+      "characters": [
+        "Мид или фид"
+      ]
+    },
+    {
+      "id": "mid-or-feed-modes-c",
+      "file": "images/mid-or-feed-modes-c.jpg",
+      "source": "modes_c.png",
+      "title": "Мид или фид: баннеры режимов, лист 3",
+      "category": "sheet",
+      "model": "GPT Image 2.6 Sunburst",
+      "note": "",
+      "date": "2026-12-27 06:52",
+      "pixels": "1800x1350",
+      "prompt": "A sheet of exactly 8 separate wide illustrations in a strict grid of 2 columns and 4 rows, every cell the same size with proportions about 8 to 3, thin dark teal gaps between the cells. Every illustration keeps its main subject on the right half of the cell, the left half is calm and darker so that a title can be placed there later. Left to right, top to bottom:\n1. Two groups of cheerful fans with plain scarves and plain flags face each other across a small town square at dusk, one side in warm amber light, the other side in violet light, a string of lanterns between them.\n2. A big old wooden board of honour in a yard, framed small portraits of funny animals, ribbons and medals, a warm lamp above it, evening.\n3. A glowing stone well in a night garden, paper scrolls and shining cards fly out of it in a spiral of golden sparks.\n4. A huge glass jar full of coins on a wooden cart, small happy fans in scarves pour coins into it, lanterns around.\n5. A morning kitchen window with a wall calendar without any marks, a kettle, a wrapped gift box and soft sunrise light.\n6. A narrow mountain road with a row of wooden stalls full of gift boxes, keys and crystals, leading up to a bright tower.\n7. A cosy wardrobe room with jackets on hangers, headphones, gaming mice on shelves and a tall mirror with a warm lamp.\n8. A lively evening market street with small tents, a cork board with blank cards, and a lantern on every stall.\nStyle: hand-painted storybook game art for a cosy, funny mobile strategy game. Chunky readable shapes, big simple forms, warm lantern light from the upper left, cool teal shadows, a soft rim light, slightly visible brush texture, clean strong silhouette. Everything is an original design: do not resemble characters, items or logos from any existing game, film or brand. No text, no letters, no numbers, no watermark.",
+      "prompt_file": "prompts/mid-or-feed-modes-c.txt",
+      "characters": [
+        "Мид или фид"
+      ]
+    },
+    {
+      "id": "mid-or-feed-modes-b",
+      "file": "images/mid-or-feed-modes-b.jpg",
+      "source": "modes_b.png",
+      "title": "Мид или фид: баннеры режимов, лист 2",
+      "category": "sheet",
+      "model": "GPT Image 2.6 Sunburst",
+      "note": "",
+      "date": "2026-12-27 06:52",
+      "pixels": "1800x1350",
+      "prompt": "A sheet of exactly 8 separate wide illustrations in a strict grid of 2 columns and 4 rows, every cell the same size with proportions about 8 to 3, thin dark teal gaps between the cells. Every illustration keeps its main subject on the right half of the cell, the left half is calm and darker so that a title can be placed there later. Left to right, top to bottom:\n1. One long forest lane, a warm lighthouse at one end and a violet lighthouse at the other end, small troops marching in between.\n2. A cosy workshop table with an open backpack full of gadgets, gears and tools.\n3. A winding board game path in the hills with two big wooden dice and a golden cup at the end.\n4. Glowing rune stones falling through a wall of wooden pegs at night.\n5. A country training camp cabin with bunk beds, computers and a kettle, evening light.\n6. A tactics room with a big cork board, strings between pins and a round lamp.\n7. A forest base with tents, a campfire kettle and a wooden throne made of a gaming chair.\n8. A hall of fame with amber busts on pedestals and hanging lanterns.\nStyle: hand-painted storybook game art for a cosy, funny mobile strategy game. Chunky readable shapes, big simple forms, warm lantern light from the upper left, cool teal shadows, a soft rim light, slightly visible brush texture, clean strong silhouette. Everything is an original design: do not resemble characters, items or logos from any existing game, film or brand. No text, no letters, no numbers, no watermark.",
+      "prompt_file": "prompts/mid-or-feed-modes-b.txt",
+      "characters": [
+        "Мид или фид"
+      ]
+    },
+    {
+      "id": "mid-or-feed-modes-a",
+      "file": "images/mid-or-feed-modes-a.jpg",
+      "source": "modes_a.png",
+      "title": "Мид или фид: баннеры режимов, лист 1",
+      "category": "sheet",
+      "model": "GPT Image 2.6 Sunburst",
+      "note": "",
+      "date": "2026-12-27 06:52",
+      "pixels": "1800x1350",
+      "prompt": "A sheet of exactly 8 separate wide illustrations in a strict grid of 2 columns and 4 rows, every cell the same size with proportions about 8 to 3, thin dark teal gaps between the cells. Every illustration keeps its main subject on the right half of the cell, the left half is calm and darker so that a title can be placed there later. Left to right, top to bottom:\n1. Two esports captains facing each other across a glowing round table with small hero figurines on it, night arena.\n2. A narrow forest path with glowing round rune stones hanging in the air and a running lantern spirit.\n3. Three small adventurers with lanterns in front of a dark swamp cave, a giant toad eye glowing inside.\n4. A wooden training yard with a row of small round walking paper lanterns and a hatchet stuck in a log.\n5. A cream lighthouse at night defended from three sides, three paths with small glowing enemies.\n6. A golden tournament cup on a stage with a bracket of ropes and lanterns behind it.\n7. A big stadium at dusk with twenty small flags of different colours.\n8. A boxing ring made of ropes and lanterns with a red glove on a post.\nStyle: hand-painted storybook game art for a cosy, funny mobile strategy game. Chunky readable shapes, big simple forms, warm lantern light from the upper left, cool teal shadows, a soft rim light, slightly visible brush texture, clean strong silhouette. Everything is an original design: do not resemble characters, items or logos from any existing game, film or brand. No text, no letters, no numbers, no watermark.",
+      "prompt_file": "prompts/mid-or-feed-modes-a.txt",
+      "characters": [
+        "Мид или фид"
+      ]
+    },
+    {
+      "id": "mid-or-feed-leagues",
+      "file": "images/mid-or-feed-leagues.jpg",
+      "source": "leagues.png",
+      "title": "Мид или фид: гербы лиг",
+      "category": "sheet",
+      "model": "GPT Image 2.6 Sunburst",
+      "note": "",
+      "date": "2026-12-27 06:52",
+      "pixels": "1800x900",
+      "prompt": "An icon sheet for a mobile game: exactly 18 separate league crest badges, each one richer and more precious than the previous one in a strict grid of 6 columns and 3 rows, every cell the same size, one object centred in each cell, the object fills about 80 percent of its cell, nothing crosses the cell borders, no grid lines, no frames, fully transparent background. Same shield-like outline family for all badges. Left to right, top to bottom:\n1. a tin badge with a park bench.\n2. a brown badge with an old computer mouse.\n3. a green wooden badge with a school bell.\n4. a teal badge with three houses.\n5. a blue badge with a city clock tower.\n6. an indigo badge with a graduation cap.\n7. a violet badge with a bus on a road.\n8. a purple silver badge with a compass.\n9. a magenta badge with a round map and mountains.\n10. a red badge with an open gate.\n11. an orange badge with a closed gate and a sealed letter.\n12. an amber badge with a globe.\n13. a golden badge with a stage light.\n14. an icy blue crystal badge with a snowflake crown.\n15. a sun shaped golden badge with a big trophy.\n16. a red and gold badge with a lion shaped lantern.\n17. a ruby and pearl badge with a world ring.\n18. a radiant white gold badge with a lighthouse and five flames.\nStyle: hand-painted storybook game art for a cosy, funny mobile strategy game. Chunky readable shapes, big simple forms, warm lantern light from the upper left, cool teal shadows, a soft rim light, slightly visible brush texture, clean strong silhouette. Everything is an original design: do not resemble characters, items or logos from any existing game, film or brand. No text, no letters, no numbers, no watermark.",
+      "prompt_file": "prompts/mid-or-feed-leagues.txt",
+      "characters": [
+        "Мид или фид"
+      ]
+    },
+    {
+      "id": "mid-or-feed-shop",
+      "file": "images/mid-or-feed-shop.jpg",
+      "source": "shop.png",
+      "title": "Мид или фид: лавка",
+      "category": "sheet",
+      "model": "GPT Image 2.6 Sunburst",
+      "note": "",
+      "date": "2026-12-27 06:52",
+      "pixels": "1800x1350",
+      "prompt": "An icon sheet for a mobile game: exactly 12 separate shop product illustrations in a strict grid of 4 columns and 3 rows, every cell the same size, one object centred in each cell, the object fills about 80 percent of its cell, nothing crosses the cell borders, no grid lines, no frames, fully transparent background. Left to right, top to bottom:\n1. a small handful of cyan crystals.\n2. a cloth bag with cyan crystals.\n3. a wooden casket full of cyan crystals.\n4. an iron chest overflowing with cyan crystals.\n5. a huge pile of cyan crystals on a cart.\n6. a round gift box with a bow and a warm glow.\n7. a starter backpack with a map, a key and crystals.\n8. a wooden shelf with golden trophy cups.\n9. an orange cat sitting on a crystal pile with a medal.\n10. a lantern spirit holding a treasure chest.\n11. a purse with amber coins.\n12. a big suitcase full of amber coins.\nStyle: hand-painted storybook game art for a cosy, funny mobile strategy game. Chunky readable shapes, big simple forms, warm lantern light from the upper left, cool teal shadows, a soft rim light, slightly visible brush texture, clean strong silhouette. Everything is an original design: do not resemble characters, items or logos from any existing game, film or brand. No text, no letters, no numbers, no watermark.",
+      "prompt_file": "prompts/mid-or-feed-shop.txt",
+      "characters": [
+        "Мид или фид"
+      ]
+    },
+    {
+      "id": "mid-or-feed-res",
+      "file": "images/mid-or-feed-res.jpg",
+      "source": "res.png",
+      "title": "Мид или фид: ресурсы",
+      "category": "sheet",
+      "model": "GPT Image 2.6 Sunburst",
+      "note": "",
+      "date": "2026-12-27 06:52",
+      "pixels": "1800x1200",
+      "prompt": "An icon sheet for a mobile game: exactly 24 separate item icons in a strict grid of 6 columns and 4 rows, every cell the same size, one object centred in each cell, the object fills about 80 percent of its cell, nothing crosses the cell borders, no grid lines, no frames, fully transparent background. Left to right, top to bottom:\n1. a small stack of round amber coins stamped with a simple lantern.\n2. a big cyan faceted crystal shaped like a candle flame.\n3. a small golden trophy cup with two handles.\n4. a coral training pass card on a lanyard.\n5. a green notebook with a pencil.\n6. a simple grey iron key.\n7. a golden key with a star shaped bow.\n8. a chunky bronze key with a square bow.\n9. an open cloth pouch full of glowing golden dust.\n10. a pink laughing theatre mask.\n11. a violet glowing star shard.\n12. an orange round token with a laurel wreath.\n13. a rolled paper with a red wax seal.\n14. a round green glass flask with a cork.\n15. a round red badge with two crossed short swords.\n16. a red boxing glove.\n17. a small hatchet chopping a gold coin in half.\n18. a fan of three blank playing cards with coloured gems.\n19. a folded map with a red flag pin.\n20. two armoured fists bumping with sparks.\n21. a sheet of round lantern stickers.\n22. a handshake in front of a big coin.\n23. a round webcam with a red light and two chat bubbles.\n24. a teal hoodie on a wooden hanger.\nStyle: hand-painted storybook game art for a cosy, funny mobile strategy game. Chunky readable shapes, big simple forms, warm lantern light from the upper left, cool teal shadows, a soft rim light, slightly visible brush texture, clean strong silhouette. Everything is an original design: do not resemble characters, items or logos from any existing game, film or brand. No text, no letters, no numbers, no watermark.",
+      "prompt_file": "prompts/mid-or-feed-res.txt",
+      "characters": [
+        "Мид или фид"
+      ]
+    },
+    {
+      "id": "mid-or-feed-parts",
+      "file": "images/mid-or-feed-parts.jpg",
+      "source": "parts.png",
+      "title": "Мид или фид: детали Мастерской",
+      "category": "sheet",
+      "model": "GPT Image 2.6 Sunburst",
+      "note": "",
+      "date": "2026-12-27 06:52",
+      "pixels": "1800x1350",
+      "prompt": "An icon sheet for a mobile game: exactly 12 separate item icons in a strict grid of 4 columns and 3 rows, every cell the same size, one object centred in each cell, the object fills about 80 percent of its cell, nothing crosses the cell borders, no grid lines, no frames, fully transparent background. Left to right, top to bottom:\n1. a wooden slingshot with a red rubber band.\n2. an amber hand lantern.\n3. a heavy iron hammer.\n4. a round blue shield.\n5. a green thermos.\n6. a violet glowing battery.\n7. a teal gadget made of a slingshot and a battery that throws lightning.\n8. a hammer whose head is a glowing orange lantern.\n9. a green round shield with a teapot in the middle.\n10. a grey storm cloud with heavy rain.\n11. a steaming teapot with a small heart shaped steam.\n12. a winged golden arrow with speed lines.\nStyle: hand-painted storybook game art for a cosy, funny mobile strategy game. Chunky readable shapes, big simple forms, warm lantern light from the upper left, cool teal shadows, a soft rim light, slightly visible brush texture, clean strong silhouette. Everything is an original design: do not resemble characters, items or logos from any existing game, film or brand. No text, no letters, no numbers, no watermark.",
+      "prompt_file": "prompts/mid-or-feed-parts.txt",
+      "characters": [
+        "Мид или фид"
+      ]
+    },
+    {
+      "id": "mid-or-feed-gear-w",
+      "file": "images/mid-or-feed-gear-w.jpg",
+      "source": "gear_w.png",
+      "title": "Мид или фид: гардероб, оружие",
+      "category": "sheet",
+      "model": "GPT Image 2.6 Sunburst",
+      "note": "",
+      "date": "2026-12-27 06:52",
+      "pixels": "1800x1440",
+      "prompt": "An icon sheet for a mobile game: exactly 20 separate fantasy weapon icons, each tilted diagonally in a strict grid of 5 columns and 4 rows, every cell the same size, one object centred in each cell, the object fills about 80 percent of its cell, nothing crosses the cell borders, no grid lines, no frames, fully transparent background. Left to right, top to bottom:\n1. a mop handle with a blue rag.\n2. a huge soup ladle.\n3. a garden hoe.\n4. a hammer drill.\n5. a brass tram handrail pole.\n6. a snow shovel.\n7. a mushroom picker knife.\n8. a beekeeper smoker.\n9. a boat hook.\n10. a wooden jam masher stained with berries.\n11. a brass lever with a pressure gauge.\n12. a silver giant needle.\n13. a teal pixel block sword.\n14. a spear sized quill pen.\n15. an amber dawn spear.\n16. a plum cane with a silver claw.\n17. a lightning rod staff.\n18. a harpoon with a lantern fish.\n19. a golden lamplighter staff with a flame.\n20. a violet twilight scythe.\nStyle: hand-painted storybook game art for a cosy, funny mobile strategy game. Chunky readable shapes, big simple forms, warm lantern light from the upper left, cool teal shadows, a soft rim light, slightly visible brush texture, clean strong silhouette. Everything is an original design: do not resemble characters, items or logos from any existing game, film or brand. No text, no letters, no numbers, no watermark.",
+      "prompt_file": "prompts/mid-or-feed-gear-w.txt",
+      "characters": [
+        "Мид или фид"
+      ]
+    },
+    {
+      "id": "mid-or-feed-gear-g",
+      "file": "images/mid-or-feed-gear-g.jpg",
+      "source": "gear_g.png",
+      "title": "Мид или фид: гардероб, свечения",
+      "category": "sheet",
+      "model": "GPT Image 2.6 Sunburst",
+      "note": "",
+      "date": "2026-12-27 06:52",
+      "pixels": "1800x1440",
+      "prompt": "An icon sheet for a mobile game: exactly 20 separate round magic aura effect icons, glowing in a strict grid of 5 columns and 4 rows, every cell the same size, one object centred in each cell, the object fills about 80 percent of its cell, nothing crosses the cell borders, no grid lines, no frames, fully transparent background. Left to right, top to bottom:\n1. a pale window light on asphalt.\n2. a swirl of soup steam.\n3. a swarm of tiny midges.\n4. a cloud of construction dust.\n5. blue sparks from tram wires.\n6. a small blizzard swirl.\n7. floating red mushroom spores.\n8. dripping golden honey drops.\n9. splashing sea water ring.\n10. a ring of red berry juice.\n11. a burst of white steam from a pipe.\n12. a swirl of silver moon dust.\n13. floating teal pixels.\n14. a circle of flying paper pages.\n15. a warm amber sun halo.\n16. a violet mist spiral.\n17. three ball lightnings.\n18. a school of glowing green fireflies.\n19. a ring of tall golden flames.\n20. falling pink stars.\nStyle: hand-painted storybook game art for a cosy, funny mobile strategy game. Chunky readable shapes, big simple forms, warm lantern light from the upper left, cool teal shadows, a soft rim light, slightly visible brush texture, clean strong silhouette. Everything is an original design: do not resemble characters, items or logos from any existing game, film or brand. No text, no letters, no numbers, no watermark.",
+      "prompt_file": "prompts/mid-or-feed-gear-g.txt",
+      "characters": [
+        "Мид или фид"
+      ]
+    },
+    {
+      "id": "mid-or-feed-gear-c",
+      "file": "images/mid-or-feed-gear-c.jpg",
+      "source": "gear_c.png",
+      "title": "Мид или фид: гардероб, накидки",
+      "category": "sheet",
+      "model": "GPT Image 2.6 Sunburst",
+      "note": "",
+      "date": "2026-12-27 06:52",
+      "pixels": "1800x1440",
+      "prompt": "An icon sheet for a mobile game: exactly 20 separate cape and coat icons, shown from the front without a person in a strict grid of 5 columns and 4 rows, every cell the same size, one object centred in each cell, the object fills about 80 percent of its cell, nothing crosses the cell borders, no grid lines, no frames, fully transparent background. Left to right, top to bottom:\n1. a teal old sports jacket.\n2. a checkered oilcloth apron.\n3. a yellow raincoat.\n4. a cape made of clear paint film with paint drops.\n5. a red and cream scarf made of tickets.\n6. a sheepskin coat.\n7. a cloak of green moss.\n8. a cape made of golden honeycomb.\n9. a cape made of signal flags.\n10. a tablecloth cape with berry stains.\n11. a brass riveted plate cape.\n12. a blue star blanket cape.\n13. a teal and magenta glitch cape.\n14. a plum robe with book marks.\n15. a cape of orange autumn leaves.\n16. a violet velvet train.\n17. a cloak of blue rain.\n18. a scaly green mantle.\n19. wings made of golden light.\n20. a pink and violet sunset train.\nStyle: hand-painted storybook game art for a cosy, funny mobile strategy game. Chunky readable shapes, big simple forms, warm lantern light from the upper left, cool teal shadows, a soft rim light, slightly visible brush texture, clean strong silhouette. Everything is an original design: do not resemble characters, items or logos from any existing game, film or brand. No text, no letters, no numbers, no watermark.",
+      "prompt_file": "prompts/mid-or-feed-gear-c.txt",
+      "characters": [
+        "Мид или фид"
+      ]
+    },
+    {
+      "id": "mid-or-feed-gear-h",
+      "file": "images/mid-or-feed-gear-h.jpg",
+      "source": "gear_h.png",
+      "title": "Мид или фид: гардероб, головные уборы",
+      "category": "sheet",
+      "model": "GPT Image 2.6 Sunburst",
+      "note": "",
+      "date": "2026-12-27 06:52",
+      "pixels": "1800x1440",
+      "prompt": "An icon sheet for a mobile game: exactly 20 separate headwear icons in a strict grid of 5 columns and 4 rows, every cell the same size, one object centred in each cell, the object fills about 80 percent of its cell, nothing crosses the cell borders, no grid lines, no frames, fully transparent background. Left to right, top to bottom:\n1. a grey baseball cap worn backwards.\n2. a starched white cook hat.\n3. a wide brim panama hat.\n4. a newspaper paper hat.\n5. a red tram conductor peaked cap.\n6. a fur hat with one ear flap up.\n7. a red mushroom cap hat.\n8. a beekeeper hat with a net.\n9. a sailor cap with two ribbons.\n10. a wreath of red berries.\n11. a brass top hat with a chimney.\n12. a blue night cap with a star.\n13. a pixel helmet with an antenna.\n14. a square scholar cap with a tassel.\n15. an amber crown.\n16. a violet midnight mask.\n17. a small thundercloud hat.\n18. a fishing rod headband with a glowing lure.\n19. a golden crown with five small flames.\n20. crescent moon horns.\nStyle: hand-painted storybook game art for a cosy, funny mobile strategy game. Chunky readable shapes, big simple forms, warm lantern light from the upper left, cool teal shadows, a soft rim light, slightly visible brush texture, clean strong silhouette. Everything is an original design: do not resemble characters, items or logos from any existing game, film or brand. No text, no letters, no numbers, no watermark.",
+      "prompt_file": "prompts/mid-or-feed-gear-h.txt",
+      "characters": [
+        "Мид или фид"
+      ]
+    },
+    {
+      "id": "mid-or-feed-items",
+      "file": "images/mid-or-feed-items.jpg",
+      "source": "items.png",
+      "title": "Мид или фид: предметы",
+      "category": "sheet",
+      "model": "GPT Image 2.6 Sunburst",
+      "note": "",
+      "date": "2026-12-27 06:52",
+      "pixels": "1800x1200",
+      "prompt": "An icon sheet for a mobile game: exactly 24 separate item icons in a strict grid of 6 columns and 4 rows, every cell the same size, one object centred in each cell, the object fills about 80 percent of its cell, nothing crosses the cell borders, no grid lines, no frames, fully transparent background. Left to right, top to bottom:\n1. a pair of oversized patched boots.\n2. a golden soup spoon.\n3. a steel thermos with steam.\n4. a round shield made of wooden planks.\n5. an old crowbar.\n6. a rolled fishing net with cork floats.\n7. a small courtyard banner on a pole, coral and cream.\n8. a wooden cuckoo clock.\n9. a patched dark cloak with a glowing clasp.\n10. a copper coil with violet sparks.\n11. a pocket flashlight with a warm beam.\n12. a round smoke bomb with a short fuse and grey smoke.\n13. a round stone rune with a glowing red orange arrow.\n14. a round stone rune with a glowing green four leaf clover.\n15. a round stone rune with a glowing golden coin.\n16. a round stone rune with a glowing light blue winged shoe.\n17. a round stone rune with a glowing violet eye.\n18. a round stone rune with a glowing mint calm wave.\n19. a round stone rune with a glowing green sprout.\n20. a round cracked stone rune with glowing pink cracks.\n21. a teal card pack wrapped with a ribbon.\n22. a golden card pack with a star clasp.\n23. a wooden chest with bronze corners.\n24. a pink round chest shaped like a laughing mouth.\nStyle: hand-painted storybook game art for a cosy, funny mobile strategy game. Chunky readable shapes, big simple forms, warm lantern light from the upper left, cool teal shadows, a soft rim light, slightly visible brush texture, clean strong silhouette. Everything is an original design: do not resemble characters, items or logos from any existing game, film or brand. No text, no letters, no numbers, no watermark.",
+      "prompt_file": "prompts/mid-or-feed-items.txt",
+      "characters": [
+        "Мид или фид"
+      ]
+    },
+    {
+      "id": "mid-or-feed-idols",
+      "file": "images/mid-or-feed-idols.jpg",
+      "source": "idols.png",
+      "title": "Мид или фид: зал славы",
+      "category": "sheet",
+      "model": "GPT Image 2.6 Sunburst",
+      "note": "",
+      "date": "2026-12-27 06:52",
+      "pixels": "1800x720",
+      "prompt": "A sheet of exactly 10 separate portraits in a strict grid of 5 columns and 2 rows, every cell the same size, thin dark teal gaps. Each cell is a bust statue of a funny legend of an invented esports hall of fame, carved from warm amber stone with small golden details, on a dark teal glowing background with laurel leaves. Left to right, top to bottom:\n1. A grandpa with a huge beard and a typewriter keyboard collar. 2. An old lady with a headscarf holding a crystal ball. 3. A young man with an alarm clock on his cap. 4. A woman with a giant magnifying glass. 5. A conductor with a baton and wild hair. 6. A professor with a very long paper scroll. 7. A coach with a teapot under his arm. 8. An empty gaming armchair with a laurel wreath. 9. A seven year old boy with a star shaped medal. 10. A lamplighter in a long coat with a tall lantern.\nStyle: hand-painted storybook game art for a cosy, funny mobile strategy game. Chunky readable shapes, big simple forms, warm lantern light from the upper left, cool teal shadows, a soft rim light, slightly visible brush texture, clean strong silhouette. Everything is an original design: do not resemble characters, items or logos from any existing game, film or brand. No text, no letters, no numbers, no watermark.",
+      "prompt_file": "prompts/mid-or-feed-idols.txt",
+      "characters": [
+        "Мид или фид"
+      ]
+    },
+    {
+      "id": "mid-or-feed-mascots",
+      "file": "images/mid-or-feed-mascots.jpg",
+      "source": "mascots.png",
+      "title": "Мид или фид: талисманы",
+      "category": "sheet",
+      "model": "GPT Image 2.6 Sunburst",
+      "note": "",
+      "date": "2026-12-27 06:52",
+      "pixels": "1800x1800",
+      "prompt": "An icon sheet for a mobile game: exactly 16 separate mascot toy characters, each a full small figure with a cute face in a strict grid of 4 columns and 4 rows, every cell the same size, one object centred in each cell, the object fills about 80 percent of its cell, nothing crosses the cell borders, no grid lines, no frames, fully transparent background. Left to right, top to bottom:\n1. an old checkered house slipper with tiny wings.\n2. a round bagel ring biscuit with a brave face.\n3. a big iron nail with a top hat.\n4. a potted cactus with a monitor for a face.\n5. a pink glazed donut with a smile.\n6. a yellow rubber bath duck with a headset.\n7. a red enamel kettle with a whistle.\n8. a green toad with glasses and a clipboard.\n9. a small blue comet with a face and a glowing tail.\n10. a round robot vacuum cleaner with one eye.\n11. a violet midnight owl with a crescent on the chest.\n12. a fluffy baby mammoth.\n13. a small red dragon curled around a warm power box.\n14. an orange cat wearing a champion medal.\n15. a tiny lantern spirit with a golden flame inside.\n16. a coral phoenix chick in a nest of embers.\nStyle: hand-painted storybook game art for a cosy, funny mobile strategy game. Chunky readable shapes, big simple forms, warm lantern light from the upper left, cool teal shadows, a soft rim light, slightly visible brush texture, clean strong silhouette. Everything is an original design: do not resemble characters, items or logos from any existing game, film or brand. No text, no letters, no numbers, no watermark.",
+      "prompt_file": "prompts/mid-or-feed-mascots.txt",
+      "characters": [
+        "Мид или фид"
+      ]
+    },
+    {
+      "id": "mid-or-feed-staff",
+      "file": "images/mid-or-feed-staff.jpg",
+      "source": "staff.png",
+      "title": "Мид или фид: персонал клуба",
+      "category": "sheet",
+      "model": "GPT Image 2.6 Sunburst",
+      "note": "",
+      "date": "2026-12-27 06:52",
+      "pixels": "1800x1350",
+      "prompt": "A character portrait sheet: exactly 12 separate portraits in a strict grid of 4 columns and 3 rows, every cell the same size, thin dark teal gaps between the cells. Each cell is a head-and-shoulders portrait of an invented adult staff member of an esports club, age 30 to 65, friendly caricature with big expressive faces, plain softly glowing background, a different muted colour in each cell. Left to right, top to bottom:\n1. A stern woman coach with a whistle and a grey bun. 2. A bald round coach with a cap and a clipboard. 3. A skinny data analyst with two pairs of glasses. 4. A curly woman analyst with charts on a tablet, no readable text. 5. A calm psychologist with a cardigan and a cup of tea. 6. A smiling woman psychologist with short grey hair and big beads. 7. A huge cook with a moustache and a ladle. 8. A young woman cook with a bandana and a pie. 9. A slick manager with a phone and a colourful tie. 10. A woman manager in a yellow suit with a folder. 11. A bearded man in a knitted sweater with a laptop. 12. An elderly gentleman with a bow tie and a cane.\nStyle: hand-painted storybook game art for a cosy, funny mobile strategy game. Chunky readable shapes, big simple forms, warm lantern light from the upper left, cool teal shadows, a soft rim light, slightly visible brush texture, clean strong silhouette. Everything is an original design: do not resemble characters, items or logos from any existing game, film or brand. No text, no letters, no numbers, no watermark.",
+      "prompt_file": "prompts/mid-or-feed-staff.txt",
+      "characters": [
+        "Мид или фид"
+      ]
+    },
+    {
+      "id": "mid-or-feed-coach",
+      "file": "images/mid-or-feed-coach.jpg",
+      "source": "coach.png",
+      "title": "Мид или фид: тренер Палыч",
+      "category": "sheet",
+      "model": "GPT Image 2.6 Sunburst",
+      "note": "",
+      "date": "2026-12-27 06:52",
+      "pixels": "1536x1024",
+      "prompt": "A character expression sheet with a fully transparent background: the SAME character drawn 6 times in a strict grid of 3 columns and 2 rows, every cell the same size, waist-up, nothing crosses the cell borders, no grid lines. The character is an invented old-school esports coach: a sturdy man about 60, thick grey moustache, bushy eyebrows, flat cap with a small lantern pin, teal knitted tracksuit jacket with cream stripes, a whistle on a cord, an enamel mug. Expressions, left to right, top to bottom:\n1. Friendly hello, waving. 2. Pointing up with one finger, explaining. 3. Laughing out loud with closed eyes. 4. Shocked, hands on his cap. 5. Proud, thumbs up. 6. Thinking, hand on the moustache.\nStyle: hand-painted storybook game art for a cosy, funny mobile strategy game. Chunky readable shapes, big simple forms, warm lantern light from the upper left, cool teal shadows, a soft rim light, slightly visible brush texture, clean strong silhouette. Everything is an original design: do not resemble characters, items or logos from any existing game, film or brand. No text, no letters, no numbers, no watermark.",
+      "prompt_file": "prompts/mid-or-feed-coach.txt",
+      "characters": [
+        "Мид или фид"
+      ]
+    },
+    {
+      "id": "mid-or-feed-title",
+      "file": "images/mid-or-feed-title.jpg",
+      "source": "title.png",
+      "title": "Мид или фид: титульная картинка",
+      "category": "sheet",
+      "model": "GPT Image 2.6 Sunburst",
+      "note": "",
+      "date": "2026-12-27 06:52",
+      "pixels": "1024x1536",
+      "prompt": "Vertical key art for a cosy funny esports manager game. A tall cream and mint lighthouse with a huge glowing amber lamp stands on a hill at dusk, its beam cuts through a violet sky. In front, a cheerful team of five figurine-like heroes stands together facing the viewer: a brass samovar knight with a burgundy scarf in the centre, a lynx girl with a giant wooden slingshot, a stout weather auntie in a teal dotted raincoat with a thundercloud hat, a beaver foreman with a yellow hard hat and a plank, a tiny bat monk with enormous ears and a golden gong. Small round paper lantern creatures walk around their feet. Far behind them across a river stands a dark violet lighthouse. The upper third of the picture is calm sky for a title. Style: hand-painted storybook game art for a cosy, funny mobile strategy game. Chunky readable shapes, big simple forms, warm lantern light from the upper left, cool teal shadows, a soft rim light, slightly visible brush texture, clean strong silhouette. Everything is an original design: do not resemble characters, items or logos from any existing game, film or brand. No text, no letters, no numbers, no watermark.",
+      "prompt_file": "prompts/mid-or-feed-title.txt",
+      "characters": [
+        "Мид или фид"
+      ]
+    },
+    {
+      "id": "mid-or-feed-lane",
+      "file": "images/mid-or-feed-lane.jpg",
+      "source": "lane.png",
+      "title": "Мид или фид: средняя тропа сбоку",
+      "category": "sheet",
+      "model": "GPT Image 2.6 Sunburst",
+      "note": "",
+      "date": "2026-12-27 06:52",
+      "pixels": "1800x1195",
+      "prompt": "Background layer for a side-view lane battle in a cosy storybook strategy game. The attached pictures are only a reference for style, colours and materials: the first is the same valley seen from above, the second shows the trees and mushrooms of this world.\nA wide flat trodden lane runs perfectly straight and horizontal from the left edge to the right edge, seen from the side and slightly from above. The lane is the band between 46 and 62 percent of the picture height, it has the same thickness everywhere and is completely empty.\nLeft half is the Valley of Dawn: sandy honey lane with pebbles and footprints, fresh mint and emerald grass, behind the lane a dense row of stylised birches with round amber crowns, ferns, a low wooden fence, a few flat stones, warm honey light. Right half is the Valley of Dusk: mauve lane with cracked slabs and curled roots, plum and violet moss, behind the lane a dense row of trees with flat violet umbrella crowns and twisted dark trunks, big coral mushrooms, tiny glowing teal mushrooms, cool lilac light. In the middle a shallow clear teal stream comes out from between the two forests, crosses the lane as a ford of flat stones and runs towards the viewer.\nBetween the trees the deeper forest is visible as soft darker silhouettes, so that the lane is closed from behind by a continuous forest wall. The tree tops make a lively uneven skyline at 8 to 20 percent of the picture height. In front of the lane there is only low ground: grass, small flowers and stones on the left, moss, fallen coral leaves and roots on the right, getting darker towards the bottom edge.\nEverything above the tree tops is fully transparent: no sky, no clouds, no sun, no stars, no mountains. No buildings, no towers, no lighthouses, no lamps, no characters, no creatures, no frame, no text, no letters, no numbers, no watermark.\nStyle: hand-painted storybook game art, chunky readable shapes, big simple forms, slightly visible gouache brush texture, clean silhouettes, original design that does not resemble any existing game.",
+      "prompt_file": "prompts/mid-or-feed-lane.txt",
+      "characters": [
+        "Мид или фид"
+      ]
+    },
+    {
+      "id": "mid-or-feed-ground",
+      "file": "images/mid-or-feed-ground.jpg",
+      "source": "ground.png",
+      "title": "Мид или фид: карта долины сверху",
+      "category": "sheet",
+      "model": "GPT Image 2.6 Sunburst",
+      "note": "",
+      "date": "2026-12-27 06:52",
+      "pixels": "939x1800",
+      "prompt": "Paint a complete top-down ground texture for a cosy storybook strategy game, using the attached colour scheme as an EXACT layout map: keep every path, circle and the river in exactly the same place, same width and same shape as in the scheme, edge to edge, no border. The camera looks strictly straight down, flat orthographic view, no perspective, no horizon. This is only the GROUND: absolutely no trees, no buildings, no towers, no characters, no creatures, no tall objects, no long cast shadows, no text, no numbers, no icons, no frame. Bottom half is the Valley of Dawn: fresh mint and emerald grass painted with soft gouache brush strokes, tiny white and yellow flowers, clover patches, small flat stones, warm sandy trodden paths with pebbles, footprints and grassy ragged edges, warm honey light. Top half is the Valley of Dusk: deep plum and violet grass and moss, fallen coral and magenta leaves, small glowing teal mushrooms caps seen from above, mauve dusty paths with cracked slabs and curled roots at the edges, cool lilac light. The two halves melt into each other along the river. The river is clear teal water with painted light ripples, pale foam and flat stepping stones near the banks, sandy shore at the bottom bank and mossy violet shore at the top bank; where the three paths meet the river there are shallow fords of flat stones. The dark round pit on the right side of the river is a deep dark pond ringed with wet black stones and lily pads; the pale mint circle on the left side is a small spring with a ring of white pebbles. The seven small grey circles on the paths are round paved stone plazas with a simple carved spiral, cream stone in the bottom half and lilac stone in the top half. The big circle at the bottom is a round town plaza of cream and honey cobblestone in concentric rings with thin mint moss lines; the big circle at the top is the same plaza in violet slate and dusty pink stone. The dark areas between the paths are forest floor: darker grass, ferns seen from above, moss, leaves, roots, needles, without trees. Rich hand painted detail everywhere, crisp readable shapes, consistent scale: a path is about four steps wide, so stones and flowers are small.",
+      "prompt_file": "prompts/mid-or-feed-ground.txt",
+      "characters": [
+        "Мид или фид"
+      ]
+    },
+    {
+      "id": "mid-or-feed-figures-c",
+      "file": "images/mid-or-feed-figures-c.jpg",
+      "source": "figures_c.png",
+      "title": "Мид или фид: постройки и деревья для 3D",
+      "category": "sheet",
+      "model": "GPT Image 2.6 Sunburst",
+      "note": "",
+      "date": "2026-12-27 06:52",
+      "pixels": "1800x1350",
+      "prompt": "Twelve separate game props for a 3D artist, strict grid of 4 columns and 3 rows, every cell the same size, one object centred in each cell with clear empty space around it, nothing crosses the cell borders, plain flat light grey background everywhere, no floor, no pedestal, no cast shadows. Chunky toy-like shapes, thick solid parts, slightly from above, front view turned very slightly to the right.\nTwo sides: DAWN side is warm honey wood, cream plaster, amber glass, mint cloth. DUSK side is dark plum wood, slate stone, violet glass, coral cloth.\nLeft to right, top to bottom:\n1 DAWN watchtower: a short round wooden tower with a big glowing amber lantern on top under a small shingle roof. 2 DUSK watchtower: a crooked stone and plum wood tower with a big glowing violet lantern held in a curled iron hook. 3 DAWN lighthouse: a stout cream lighthouse with mint stripes, balcony, large amber lamp room and a round roof. 4 DUSK lighthouse: a stout slate lighthouse with coral stripes, thorny balcony, large violet lamp room and a crescent on the roof.\n5 DAWN gate: a wide wooden arch gate with one hanging amber lantern and mint flags. 6 DUSK gate: a wide stone arch gate with one hanging violet lantern and coral flags. 7 DAWN little walking lantern creature: round amber paper lantern with a face, two short legs, tiny leaf cap. 8 DUSK little walking lantern creature: square violet paper lantern with a grumpy face, two short legs, tiny horn cap.\n9 a huge friendly-scary toad with an anglerfish lure lamp on its forehead, wide mouth, water lilies on the back. 10 a stylised birch tree with a round amber crown. 11 a stylised tree with a flat violet umbrella crown and a twisted trunk. 12 a cluster of three big coral-coloured mushrooms on a mossy stone.\nEven soft studio light, matte painted surfaces, clear readable colours, hand-painted storybook style, original designs, do not resemble any existing game. No text, no letters, no numbers, no watermark.",
+      "prompt_file": "prompts/mid-or-feed-figures-c.txt",
+      "characters": [
+        "Мид или фид"
+      ]
+    },
+    {
+      "id": "mid-or-feed-figures-b",
+      "file": "images/mid-or-feed-figures-b.jpg",
+      "source": "figures_b.png",
+      "title": "Мид или фид: фигурки героев, лист 2",
+      "category": "sheet",
+      "model": "GPT Image 2.6 Sunburst",
+      "note": "",
+      "date": "2026-12-27 06:52",
+      "pixels": "1800x1350",
+      "prompt": "The attached image is the character reference sheet (4 columns, 3 rows). Draw the SAME 12 characters, same order, same colours, same costumes, as full-body collectible tabletop figurines for a 3D artist. Strict grid of 4 columns and 3 rows, every cell the same size, one figurine centred in each cell with clear empty space around it, nothing crosses the cell borders, plain flat light grey background everywhere, no floor, no pedestal, no cast shadows.\nEvery figurine: whole body visible from the top of the head to the feet, chunky chibi proportions about two and a half heads tall, big head, short thick legs, thick arms held a little away from the body, front view turned very slightly to the right, neutral standing pose, simple solid shapes, no thin floating parts, no smoke, no loose particles, nothing detached from the body.\nLeft to right, top to bottom:\n1 crab sailor with sea shell hat, striped shirt, one gigantic claw. 2 tiny bat monk with enormous ears, saffron robe, golden gong strapped on the back. 3 living campfire with a face sitting in an iron cauldron that has three short legs, stick with marshmallow in hand. 4 chubby bumblebee pilot with aviator cap, small wings, brass lance. 5 girl with an old television for a head, bent antennas, cables as a scarf, white blouse, dark shorts and boots. 6 crow accountant in green vest, monocle, golden abacus blade. 7 spinning top dancer: painted wooden top body on a metal tip, two arms with open paper fans, high hair bun. 8 living hedge gardener in straw hat and linen apron, garden shears. 9 walking machine with a glass fishbowl and a goldfish pilot, two red boxing gloves, short metal legs. 10 beaver foreman in yellow hard hat and orange vest, wooden plank on the shoulder, flat tail. 11 goose cavalryman with tall blue hat with a plume, blue jacket with gold cords, sabre. 12 owl librarian in plum cardigan, half-moon glasses, one big open book in the wings.\nEven soft studio light, matte painted surfaces, clear readable colours, hand-painted storybook style, original designs. No text, no letters, no numbers, no watermark.",
+      "prompt_file": "prompts/mid-or-feed-figures-b.txt",
+      "characters": [
+        "Мид или фид"
+      ]
+    },
+    {
+      "id": "mid-or-feed-figures-a",
+      "file": "images/mid-or-feed-figures-a.jpg",
+      "source": "figures_a.png",
+      "title": "Мид или фид: фигурки героев, лист 1",
+      "category": "sheet",
+      "model": "GPT Image 2.6 Sunburst",
+      "note": "",
+      "date": "2026-12-27 06:52",
+      "pixels": "1800x1350",
+      "prompt": "The attached image is the character reference sheet (4 columns, 3 rows). Draw the SAME 12 characters, same order, same colours, same costumes, as full-body collectible tabletop figurines for a 3D artist. Strict grid of 4 columns and 3 rows, every cell the same size, one figurine centred in each cell with clear empty space around it, nothing crosses the cell borders, plain flat light grey background everywhere, no floor, no pedestal, no cast shadows.\nEvery figurine: whole body visible from the top of the head to the feet, chunky chibi proportions about two and a half heads tall, big head, short thick legs, thick arms held a little away from the body, front view turned very slightly to the right, neutral standing pose, simple solid shapes, no thin floating parts, no smoke, no loose particles, nothing detached from the body.\nLeft to right, top to bottom:\n1 brass samovar knight with teapot crown, burgundy scarf, round shield. 2 weather auntie in teal dotted raincoat, thundercloud as a hat, closed patched umbrella held like a staff. 3 snail gentleman knight with castle on his spiral shell, monocle, moustache, small lance. 4 courier boy with winged red cap, satchel of parcels, holding a big parcel. 5 moss giantess with red mushrooms on the shoulders, holding a lantern. 6 bell-headed giant in teal cloak, holding a big wooden bell clapper as a hammer. 7 lynx girl with orange scarf and a giant wooden slingshot. 8 round berry doctor in stained white coat, jars on his back, holding a jar. 9 ivory and black chess queen automaton with crown and a sceptre. 10 green grasshopper blacksmith in leather apron, anvil on the back, hammer in hand. 11 bread golem with apron and a rolling pin. 12 moonlight seamstress in midnight blue dress, crescent hat, giant silver needle.\nEven soft studio light, matte painted surfaces, clear readable colours, hand-painted storybook style, original designs. No text, no letters, no numbers, no watermark.",
+      "prompt_file": "prompts/mid-or-feed-figures-a.txt",
+      "characters": [
+        "Мид или фид"
+      ]
+    },
+    {
+      "id": "mid-or-feed-players-b",
+      "file": "images/mid-or-feed-players-b.jpg",
+      "source": "players_b.png",
+      "title": "Мид или фид: игроки, лист 2",
+      "category": "sheet",
+      "model": "GPT Image 2.6 Sunburst",
+      "note": "",
+      "date": "2026-12-27 06:52",
+      "pixels": "1800x1350",
+      "prompt": "A character portrait sheet: exactly 12 separate portraits in a strict grid of 4 columns and 3 rows, every cell the same size, thin dark teal gaps between the cells. Each cell is a head-and-shoulders portrait of an invented young adult esports player, age 19 to 30, all different people, friendly caricature with big expressive faces, each wearing a different gaming headset around the neck or on the head and a plain team jersey in deep amber and dark navy without any logo. Plain softly glowing background, a different muted colour in each cell. Portraits, left to right, top to bottom:\n1. Guy with bright blue spiky hair and a gap-toothed smile. 2. Woman with a high ginger ponytail and big round earrings, winking. 3. Broad-shouldered guy with a square jaw, dimples and a tiny headset. 4. Woman with glasses, black fringe and a pencil behind the ear, thinking. 5. Older-looking guy, grey stubble, tired kind eyes, scarf. 6. Woman with pink space buns blowing a bubble gum. 7. Guy with dreadlocks tied up and a wide relaxed smile. 8. Woman with a bandana, sunburnt nose and a cocky smirk. 9. Pale guy with dark circles under the eyes and a hoodie, sipping tea. 10. Woman with short curly brown hair and a loud battle shout. 11. Round-faced guy with a bowl haircut, very surprised. 12. Elegant woman with a long silver braid, calm half smile.\nStyle: hand-painted storybook game art for a cosy, funny mobile strategy game. Chunky readable shapes, big simple forms, warm lantern light from the upper left, cool teal shadows, a soft rim light, slightly visible brush texture, clean strong silhouette. Everything is an original design: do not resemble any real person, character, item or logo. No text, no letters, no numbers, no watermark.",
+      "prompt_file": "prompts/mid-or-feed-players-b.txt",
+      "characters": [
+        "Мид или фид"
+      ]
+    },
+    {
+      "id": "mid-or-feed-players-a",
+      "file": "images/mid-or-feed-players-a.jpg",
+      "source": "players_a.png",
+      "title": "Мид или фид: игроки, лист 1",
+      "category": "sheet",
+      "model": "GPT Image 2.6 Sunburst",
+      "note": "",
+      "date": "2026-12-27 06:52",
+      "pixels": "1800x1350",
+      "prompt": "A character portrait sheet: exactly 12 separate portraits in a strict grid of 4 columns and 3 rows, every cell the same size, thin dark teal gaps between the cells. Each cell is a head-and-shoulders portrait of an invented young adult esports player, age 19 to 30, all different people, friendly caricature with big expressive faces, each wearing a different gaming headset around the neck or on the head and a plain team jersey in cream and teal without any logo. Plain softly glowing background, a different muted colour in each cell. Portraits, left to right, top to bottom:\n1. Red curly hair, freckles, sly grin. 2. Shaved head, thick black beard, calm look. 3. Woman with a short platinum bob, raised eyebrow. 4. Chubby guy with round glasses and a snack in his hand. 5. Woman with long dark braids and a confident smile. 6. Skinny guy with a huge messy blond mop covering one eye. 7. Tall guy with a long nose, beanie and a sleepy face. 8. Woman with a big afro and yellow headset, laughing. 9. Guy with a moustache and slicked back hair, very serious. 10. Woman with a buzz cut, a scar on the eyebrow and a focused stare. 11. Guy with a black ponytail and thin glasses. 12. Woman in a hood with cat ear headset, bored look.\nStyle: hand-painted storybook game art for a cosy, funny mobile strategy game. Chunky readable shapes, big simple forms, warm lantern light from the upper left, cool teal shadows, a soft rim light, slightly visible brush texture, clean strong silhouette. Everything is an original design: do not resemble any real person, character, item or logo. No text, no letters, no numbers, no watermark.",
+      "prompt_file": "prompts/mid-or-feed-players-a.txt",
+      "characters": [
+        "Мид или фид"
+      ]
+    },
+    {
+      "id": "mid-or-feed-heroes-a",
+      "file": "images/mid-or-feed-heroes-a.jpg",
+      "source": "heroes_a.png",
+      "title": "Мид или фид: герои, лист 1",
+      "category": "sheet",
+      "model": "GPT Image 2.6 Sunburst",
+      "note": "",
+      "date": "2026-12-27 06:52",
+      "pixels": "1800x1350",
+      "prompt": "A character portrait sheet: exactly 12 separate portraits in a strict grid of 4 columns and 3 rows, every cell the same size, thin dark teal gaps between the cells. Each cell is a head-and-shoulders portrait, the character fills the cell, looks slightly to the right, with a simple softly glowing background in its own colour. Portraits, left to right, top to bottom:\n1. A walking brass samovar as a sturdy knight: round polished copper body, a small teapot as a crown, steam from the handles, tiny friendly glowing eyes behind the grille, burgundy scarf. Background burgundy.\n2. A stout cheerful weather auntie in a teal raincoat with white dots, a small thundercloud sitting on her head like a hat, holding a patched umbrella with sparks on its tips. Background storm blue.\n3. A snail gentleman knight with a monocle and a curled moustache, a huge spiral shell built like a little castle with towers and flags, mint skin. Background pale mint.\n4. A lanky young courier in a red cap with paper wings on it, a big leather satchel full of parcels, freckles, a wide grin. Background navy.\n5. A huge gentle motherly moss giantess, blue-green moss for hair, red mushrooms on her shoulders, bark skin, holding a small warm lantern. Background deep green.\n6. A broad giant whose head is a big bronze bell with two round holes for eyes, thick rope collar, teal cloak. Background bronze brown.\n7. A lynx girl with tufted ears, sandy fur, a long orange scarf, a giant wooden slingshot over the shoulder, cocky smile. Background sand orange.\n8. A jolly round doctor with thick goggles and a berry-stained white coat, a rack of glowing fruit jars on his back. Background raspberry.\n9. An elegant automaton chess queen carved of ivory and black lacquer, a crown with tiny floating pawns circling around it, calm violet eyes. Background violet.\n10. A lime-green grasshopper blacksmith in a leather apron, a tiny hammer behind the antenna, soot on the cheeks, an anvil strapped to the back. Background steel grey.\n11. A golem made of golden bread loaves with a poppy-seed crust, a rolling pin on the shoulder, flour dust in the air, kind sleepy eyes. Background warm cream brown.\n12. A slim seamstress of moonlight in a midnight blue dress, a crescent-shaped pincushion hat with pins, a giant silver needle with a glowing thread. Background midnight blue.",
+      "prompt_file": "prompts/mid-or-feed-heroes-a.txt",
+      "characters": [
+        "Мид или фид"
+      ]
+    },
     {
       "id": "mid-or-feed-heroes-b",
       "file": "images/mid-or-feed-heroes-b.jpg",
@@ -18,7 +434,7 @@
       "prompt": "A character portrait sheet: exactly 12 separate portraits in a strict grid of 4 columns and 3 rows, every cell the same size, thin dark teal gaps between the cells. Each cell is a head-and-shoulders portrait, the character fills the cell, looks slightly to the right, with a simple softly glowing background in its own colour. Portraits, left to right, top to bottom:\n1. A crab sailor with coral-red armour, one gigantic claw raised, a hat made from a big sea shell, a striped shirt. Background sea navy.\n2. A tiny bat monk with enormous ears, saffron robe, eyes closed in calm, a round golden gong strapped on the back. Background purple.\n3. A living campfire sitting in a round iron cauldron, flame face with a mischievous smile, holding a stick with a toasted marshmallow. Background ember orange.\n4. A chubby bumblebee pilot in a leather aviator cap with goggles, fluffy collar, a long brass lance on the shoulder. Background honey yellow.\n5. A girl with an old round-cornered television instead of a head, a simple smiling face drawn in glowing lines on the screen, bent antennas like ears, colourful cables around the neck like a scarf. Background magenta.\n6. A crow accountant with a gold coin monocle, a green vest and white collar, holding an abacus shaped like a blade. Background dark emerald.\n7. A dancer whose body is a painted wooden spinning top with red, white and gold stripes, two open paper fans, hair in a high bun. Background crimson.\n8. A gardener who is a living trimmed hedge in a straw hat, two flowers for eyes, huge garden shears on the shoulder. Background fresh leaf green.\n9. A walking machine with a big round glass fishbowl on top, a serious goldfish pilot inside the water, two red boxing gloves on mechanical arms. Background sky blue.\n10. A beaver construction foreman in a yellow hard hat and an orange vest, big front teeth, a wooden plank on the shoulder, a pencil behind the ear. Background brick orange.\n11. A proud goose cavalryman with a long neck, a tall dark blue hat with a plume, a jacket with gold cords, a curved sabre. Background royal blue.\n12. An owl librarian in a plum cardigan, half-moon glasses, a cloud of flying open books around her. Background plum.",
       "prompt_file": "prompts/mid-or-feed-heroes-b.txt",
       "characters": [
-        "Tigra"
+        "Мид или фид"
       ]
     },
     {

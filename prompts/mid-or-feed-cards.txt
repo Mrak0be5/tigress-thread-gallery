@@ -1,0 +1,18 @@
+An icon sheet for a mobile game: exactly 16 separate item icons in a strict grid of 4 columns and 4 rows, every cell the same size, one object centred in each cell, the object fills about 80 percent of its cell, nothing crosses the cell borders, no grid lines, no frames, fully transparent background. Left to right, top to bottom:
+1. a pair of small brown running boots with tiny feather wings.
+2. a thick hand-knitted red and cream scarf, folded in a loop.
+3. a wooden bow with a tight glowing string.
+4. a hooded cloak made of green autumn leaves.
+5. an iron frying pan used as a shield, with a leather strap.
+6. a heavy oak club with iron bands.
+7. a brass oil lamp full of bright golden oil.
+8. a round polished glass lens in a brass ring with a star shaped sparkle.
+9. a short piece of a strong stone brick wall with moss.
+10. a wooden hourglass with glowing blue sand.
+11. two small bright sparks flying together, connected by a thin golden thread.
+12. a tall amber banner on a pole with a simple rising sun shape.
+13. a curved barrier made of warm golden light panels.
+14. three small walking lanterns with legs running together.
+15. a very bright round light bulb bursting with rays.
+16. a rolled parchment scroll with an amber wax seal.
+Style: hand-painted storybook game art for a cosy, funny mobile strategy game. Chunky readable shapes, big simple forms, warm lantern light from the upper left, cool teal shadows, a soft rim light, slightly visible brush texture, clean strong silhouette. Everything is an original design: do not resemble characters, items or logos from any existing game, film or brand. No text, no letters, no numbers, no watermark.

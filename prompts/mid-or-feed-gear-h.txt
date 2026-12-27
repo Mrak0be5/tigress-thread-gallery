@@ -1,0 +1,22 @@
+An icon sheet for a mobile game: exactly 20 separate headwear icons in a strict grid of 5 columns and 4 rows, every cell the same size, one object centred in each cell, the object fills about 80 percent of its cell, nothing crosses the cell borders, no grid lines, no frames, fully transparent background. Left to right, top to bottom:
+1. a grey baseball cap worn backwards.
+2. a starched white cook hat.
+3. a wide brim panama hat.
+4. a newspaper paper hat.
+5. a red tram conductor peaked cap.
+6. a fur hat with one ear flap up.
+7. a red mushroom cap hat.
+8. a beekeeper hat with a net.
+9. a sailor cap with two ribbons.
+10. a wreath of red berries.
+11. a brass top hat with a chimney.
+12. a blue night cap with a star.
+13. a pixel helmet with an antenna.
+14. a square scholar cap with a tassel.
+15. an amber crown.
+16. a violet midnight mask.
+17. a small thundercloud hat.
+18. a fishing rod headband with a glowing lure.
+19. a golden crown with five small flames.
+20. crescent moon horns.
+Style: hand-painted storybook game art for a cosy, funny mobile strategy game. Chunky readable shapes, big simple forms, warm lantern light from the upper left, cool teal shadows, a soft rim light, slightly visible brush texture, clean strong silhouette. Everything is an original design: do not resemble characters, items or logos from any existing game, film or brand. No text, no letters, no numbers, no watermark.

@@ -1,0 +1,22 @@
+An icon sheet for a mobile game: exactly 20 separate fantasy weapon icons, each tilted diagonally in a strict grid of 5 columns and 4 rows, every cell the same size, one object centred in each cell, the object fills about 80 percent of its cell, nothing crosses the cell borders, no grid lines, no frames, fully transparent background. Left to right, top to bottom:
+1. a mop handle with a blue rag.
+2. a huge soup ladle.
+3. a garden hoe.
+4. a hammer drill.
+5. a brass tram handrail pole.
+6. a snow shovel.
+7. a mushroom picker knife.
+8. a beekeeper smoker.
+9. a boat hook.
+10. a wooden jam masher stained with berries.
+11. a brass lever with a pressure gauge.
+12. a silver giant needle.
+13. a teal pixel block sword.
+14. a spear sized quill pen.
+15. an amber dawn spear.
+16. a plum cane with a silver claw.
+17. a lightning rod staff.
+18. a harpoon with a lantern fish.
+19. a golden lamplighter staff with a flame.
+20. a violet twilight scythe.
+Style: hand-painted storybook game art for a cosy, funny mobile strategy game. Chunky readable shapes, big simple forms, warm lantern light from the upper left, cool teal shadows, a soft rim light, slightly visible brush texture, clean strong silhouette. Everything is an original design: do not resemble characters, items or logos from any existing game, film or brand. No text, no letters, no numbers, no watermark.

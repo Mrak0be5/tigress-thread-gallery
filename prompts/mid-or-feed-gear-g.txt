@@ -1,0 +1,22 @@
+An icon sheet for a mobile game: exactly 20 separate round magic aura effect icons, glowing in a strict grid of 5 columns and 4 rows, every cell the same size, one object centred in each cell, the object fills about 80 percent of its cell, nothing crosses the cell borders, no grid lines, no frames, fully transparent background. Left to right, top to bottom:
+1. a pale window light on asphalt.
+2. a swirl of soup steam.
+3. a swarm of tiny midges.
+4. a cloud of construction dust.
+5. blue sparks from tram wires.
+6. a small blizzard swirl.
+7. floating red mushroom spores.
+8. dripping golden honey drops.
+9. splashing sea water ring.
+10. a ring of red berry juice.
+11. a burst of white steam from a pipe.
+12. a swirl of silver moon dust.
+13. floating teal pixels.
+14. a circle of flying paper pages.
+15. a warm amber sun halo.
+16. a violet mist spiral.
+17. three ball lightnings.
+18. a school of glowing green fireflies.
+19. a ring of tall golden flames.
+20. falling pink stars.
+Style: hand-painted storybook game art for a cosy, funny mobile strategy game. Chunky readable shapes, big simple forms, warm lantern light from the upper left, cool teal shadows, a soft rim light, slightly visible brush texture, clean strong silhouette. Everything is an original design: do not resemble characters, items or logos from any existing game, film or brand. No text, no letters, no numbers, no watermark.

@@ -1,0 +1,18 @@
+An icon sheet for a mobile game: exactly 16 separate mascot toy characters, each a full small figure with a cute face in a strict grid of 4 columns and 4 rows, every cell the same size, one object centred in each cell, the object fills about 80 percent of its cell, nothing crosses the cell borders, no grid lines, no frames, fully transparent background. Left to right, top to bottom:
+1. an old checkered house slipper with tiny wings.
+2. a round bagel ring biscuit with a brave face.
+3. a big iron nail with a top hat.
+4. a potted cactus with a monitor for a face.
+5. a pink glazed donut with a smile.
+6. a yellow rubber bath duck with a headset.
+7. a red enamel kettle with a whistle.
+8. a green toad with glasses and a clipboard.
+9. a small blue comet with a face and a glowing tail.
+10. a round robot vacuum cleaner with one eye.
+11. a violet midnight owl with a crescent on the chest.
+12. a fluffy baby mammoth.
+13. a small red dragon curled around a warm power box.
+14. an orange cat wearing a champion medal.
+15. a tiny lantern spirit with a golden flame inside.
+16. a coral phoenix chick in a nest of embers.
+Style: hand-painted storybook game art for a cosy, funny mobile strategy game. Chunky readable shapes, big simple forms, warm lantern light from the upper left, cool teal shadows, a soft rim light, slightly visible brush texture, clean strong silhouette. Everything is an original design: do not resemble characters, items or logos from any existing game, film or brand. No text, no letters, no numbers, no watermark.

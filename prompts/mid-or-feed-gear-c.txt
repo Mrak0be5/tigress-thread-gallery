@@ -1,0 +1,22 @@
+An icon sheet for a mobile game: exactly 20 separate cape and coat icons, shown from the front without a person in a strict grid of 5 columns and 4 rows, every cell the same size, one object centred in each cell, the object fills about 80 percent of its cell, nothing crosses the cell borders, no grid lines, no frames, fully transparent background. Left to right, top to bottom:
+1. a teal old sports jacket.
+2. a checkered oilcloth apron.
+3. a yellow raincoat.
+4. a cape made of clear paint film with paint drops.
+5. a red and cream scarf made of tickets.
+6. a sheepskin coat.
+7. a cloak of green moss.
+8. a cape made of golden honeycomb.
+9. a cape made of signal flags.
+10. a tablecloth cape with berry stains.
+11. a brass riveted plate cape.
+12. a blue star blanket cape.
+13. a teal and magenta glitch cape.
+14. a plum robe with book marks.
+15. a cape of orange autumn leaves.
+16. a violet velvet train.
+17. a cloak of blue rain.
+18. a scaly green mantle.
+19. wings made of golden light.
+20. a pink and violet sunset train.
+Style: hand-painted storybook game art for a cosy, funny mobile strategy game. Chunky readable shapes, big simple forms, warm lantern light from the upper left, cool teal shadows, a soft rim light, slightly visible brush texture, clean strong silhouette. Everything is an original design: do not resemble characters, items or logos from any existing game, film or brand. No text, no letters, no numbers, no watermark.
